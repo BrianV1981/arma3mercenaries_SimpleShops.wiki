@@ -97,8 +97,8 @@ All scripts and functions related to shops, garages, and ATMs were updated to us
 Parameters and scripts were adjusted to ensure that all shops and garages could be accessed and used via the ACE Interaction menu. This involved aligning functions and parameters to work seamlessly within the ACE framework.
 
 ### UI Optimization
-UI elements across all modules were updated to ensure they correctly linked to the Grad Money system and provided a smooth and responsive user experience.
+UI elements across all modules were updated to ensure they were correctly linked to the Grad Money system and provided a smooth and responsive user experience.
 
 ## Conclusion
-Through systematic updates, integration of the Grad Money system, and ensuring ACE Interaction compatibility, we have modernized the entire shopping, garage, and ATM systems within the Arma 3 mission. These updates ensure that all related functionalities are handled consistently and efficiently, providing players with a seamless and immersive experience.
+Through systematic updates, integration of the Grad Money system, and ensuring ACE Interaction compatibility, we have overhauled the entire shopping, garage, and ATM systems within HG simple shops. These updates ensure that all related functionalities between HG simple shops, grad-moneyMenu, and grad-listBuyMenu are handled consistently and efficiently, providing players with a seamless experience.
 
